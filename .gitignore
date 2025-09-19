@@ -1,0 +1,22 @@
+# Eclipse files
+*.classpath
+*.project
+*.settings/
+
+# Maven/Gradle build folders
+target/
+build/
+
+# Logs
+*.log
+
+# STS/IDE caches
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea
+*.iml
+
+# VS Code
+.vscode/

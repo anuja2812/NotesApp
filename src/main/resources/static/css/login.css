@@ -1,0 +1,98 @@
+/* Full-screen gradient background */
+body {
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    color: #000; /* default text color black */
+}
+
+/* Centered login wrapper with transparent background */
+.login-wrapper {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    width: 350px;
+    color: #000; /* ensure text inside is black */
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 35px;
+    font-weight: 600;
+}
+
+/* Form styling */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form input {
+    padding: 12px 15px;
+    border-radius: 30px;
+    border: 1px solid rgba(0,0,0,0.5);
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.2);
+    color: #000; /* input text black */
+    transition: all 0.3s ease;
+}
+
+.login-form input::placeholder {
+    color: rgba(0,0,0,0.7); /* placeholder dark gray */
+}
+
+.login-form input:focus {
+    background: rgba(255,255,255,0.3);
+    border-color: #000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Button styling */
+.login-form button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5); /* same as page gradient */
+    color: #000; /* button text black */
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.login-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    filter: brightness(1.1);
+}
+
+/* Error message */
+.error {
+    color: #ff4c4c; /* keep error red for visibility */
+    margin: 15px 0;
+    font-weight: 500;
+}
+
+/* Register link */
+.register-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #000; /* link text black */
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+.register-link:hover {
+    color: #333; /* darken on hover */
+}
